@@ -1,0 +1,41 @@
+[
+  {
+    "employee_id": "EMP-1001",
+    "feature_set_version": "fs-v1.0",
+    "as_of": "2026-11-29",
+    "resume_jd_match": 60,
+    "interview_improvement_severity": 55,
+    "week1_responsibility_delta": 65,
+    "promotion_readiness_gap": 0,
+    "work_stack_delta": 0,
+    "weekly_available_learning_hours": 6,
+    "approved_leave_days": 0,
+    "high_load_window": true
+  },
+  {
+    "employee_id": "EMP-2045",
+    "feature_set_version": "fs-v1.0",
+    "as_of": "2026-11-29",
+    "resume_jd_match": 72,
+    "interview_improvement_severity": 50,
+    "week1_responsibility_delta": 0,
+    "promotion_readiness_gap": 58,
+    "work_stack_delta": 0,
+    "weekly_available_learning_hours": 4,
+    "approved_leave_days": 1,
+    "high_load_window": true
+  },
+  {
+    "employee_id": "EMP-3098",
+    "feature_set_version": "fs-v1.0",
+    "as_of": "2026-11-29",
+    "resume_jd_match": 48,
+    "interview_improvement_severity": 0,
+    "week1_responsibility_delta": 0,
+    "promotion_readiness_gap": 0,
+    "work_stack_delta": 82,
+    "weekly_available_learning_hours": 6,
+    "approved_leave_days": 0,
+    "high_load_window": true
+  }
+]

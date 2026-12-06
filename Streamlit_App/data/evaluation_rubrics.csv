@@ -1,0 +1,17 @@
+module_id,criterion,weight,evidence
+M01,Technical correctness,40,Demonstrate a working API
+M01,Testing,30,Include passing unit and integration tests
+M01,Security,30,Apply authentication and input validation
+M02,Workflow correctness,40,Complete branch and release workflow
+M02,Documentation,30,Document handoff and run steps
+M02,Team handoff,30,Obtain reviewer sign-off
+M03,Deployment,35,Deploy successfully
+M03,Monitoring,35,Create useful health and error signals
+M03,Runbook,30,Document incident response
+M04,Architecture,35,Recommend a defensible architecture
+M04,Leadership,35,Define a 30-60-90 leadership plan
+M04,Communication,30,Present clearly to executives
+M05,Delivery,40,Meet PoC function and deadline
+M05,Security,25,Protect secrets and access
+M05,Observability,20,"Enable logs, metrics and traces"
+M05,Operations,15,Provide operational handoff

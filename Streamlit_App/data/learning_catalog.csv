@@ -1,0 +1,6 @@
+module_id,title,skills,prerequisites,hours,evaluation_task,reviewer,pass_threshold
+M01,Python and API Foundations,Python;REST APIs,,2,Submit one tested REST API with authentication and a 10-minute demo.,Engineering SME,80
+M02,"Git, Linux and Team Delivery",Git;Linux,M01,2,Complete a branch/release exercise and obtain SME sign-off.,Reporting Manager,80
+M03,"Cloud, Kubernetes and Observability",Kubernetes;Observability;Azure Functions,M01|M02,4,Deploy a monitored service and defend an incident runbook.,Platform SME,80
+M04,Analytics Architecture and Executive Communication,Architecture;Executive communication;People leadership;Cloud analytics,M01,4,Present an architecture recommendation and leadership 30-60-90 plan.,Promotion Committee Member,85
+M05,Azure Event-Driven Integration,Azure Functions;Event Hub;Key Vault;Application Insights,M01|M02,6,"Deliver a secure PoC, operations runbook and deadline demo.",PoC Manager,85

@@ -1,0 +1,141 @@
+[
+  {
+    "employee_id": "EMP-1001",
+    "case": "New-Hire Onboarding",
+    "as_of": "2026-11-29",
+    "profile": {
+      "resume": "MCA graduate; 2 years Python, REST APIs, SQL and customer support automation.",
+      "interview": {
+        "positives": [
+          "clear communicator",
+          "strong debugging"
+        ],
+        "gaps": [
+          "limited Kubernetes",
+          "no production observability"
+        ],
+        "sentiment": "strong hire"
+      },
+      "week1_notes": "Team uses legacy Jenkins handoffs; DataOps onboarding requires manual certificate renewal; informal review occurs with platform lead every Thursday.",
+      "jd": {
+        "role": "Junior Platform Engineer",
+        "required": [
+          "Python",
+          "REST APIs",
+          "SQL",
+          "Git",
+          "Linux"
+        ],
+        "preferred": [
+          "Kubernetes",
+          "Observability"
+        ],
+        "version": "JD-2026-04"
+      }
+    },
+    "learning_hours": 6,
+    "schedule": {
+      "calendar": "2026-11-29",
+      "leave": 0,
+      "high_load": [
+        "Fortnightly production release"
+      ]
+    }
+  },
+  {
+    "employee_id": "EMP-2045",
+    "case": "Internal Promotion",
+    "as_of": "2026-11-29",
+    "profile": {
+      "resume": "Senior Analyst; 5 years analytics, stakeholder reporting and SQL; led three BI migrations.",
+      "appraisal": "Exceeds expectations in ownership; needs stronger technical leadership and architecture judgement.",
+      "360": "Trusted delivery lead; delegates too late under ambiguity; strong coaching, needs executive communication.",
+      "current_jd": {
+        "role": "Senior Analyst",
+        "required": [
+          "SQL",
+          "Power BI",
+          "Stakeholder management"
+        ],
+        "version": "JD-2025-11"
+      },
+      "target_jd": {
+        "role": "Analytics Manager",
+        "required": [
+          "People leadership",
+          "Architecture",
+          "SQL",
+          "Executive communication",
+          "Cloud analytics"
+        ],
+        "version": "JD-2026-08"
+      }
+    },
+    "learning_hours": 4,
+    "schedule": {
+      "calendar": "2026-11-29",
+      "leave": 1,
+      "high_load": [
+        "Quarter-end close",
+        "Team planning"
+      ]
+    }
+  },
+  {
+    "employee_id": "EMP-3098",
+    "case": "Work-Stack / Assignment / PoC",
+    "as_of": "2026-11-29",
+    "profile": {
+      "current_stack": [
+        "Java",
+        "Oracle",
+        "REST APIs"
+      ],
+      "poc_brief": "Within 14 days, build a secure Azure Functions API with Event Hub, Key Vault and Application Insights; demo to operations team.",
+      "target_platform": [
+        "Azure Functions",
+        "Event Hub",
+        "Key Vault",
+        "Application Insights"
+      ],
+      "urgent_deadline": "2026-12-13"
+    },
+    "learning_hours": 6,
+    "schedule": {
+      "calendar": "2026-11-29",
+      "leave": 0,
+      "high_load": [
+        "PoC demo",
+        "Deadline shift"
+      ]
+    }
+  },
+  {
+    "employee_id": "EMP-BAD",
+    "case": "Malformed / Incomplete",
+    "as_of": "2026-11-29",
+    "profile": {
+      "resume": "Candidate notes and email joe.sample@example.com",
+      "interview": {
+        "positives": [
+          "good"
+        ],
+        "gaps": [
+          "poor"
+        ],
+        "contradictory_flag": true
+      },
+      "jd": {
+        "role": "Platform Engineer",
+        "required": [],
+        "version": null
+      }
+    },
+    "learning_hours": null,
+    "schedule": {
+      "calendar": null,
+      "leave": null,
+      "high_load": []
+    }
+  }
+]

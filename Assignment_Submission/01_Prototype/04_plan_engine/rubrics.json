@@ -1,0 +1,38 @@
+{
+  "M01": {
+    "Technical correctness": 40,
+    "Testing": 30,
+    "Security": 30,
+    "pass_threshold": 80,
+    "reviewer": "Engineering SME"
+  },
+  "M02": {
+    "Workflow correctness": 40,
+    "Documentation": 30,
+    "Team handoff": 30,
+    "pass_threshold": 80,
+    "reviewer": "Reporting Manager"
+  },
+  "M03": {
+    "Deployment": 35,
+    "Monitoring": 35,
+    "Runbook": 30,
+    "pass_threshold": 80,
+    "reviewer": "Platform SME"
+  },
+  "M04": {
+    "Architecture": 35,
+    "Leadership": 35,
+    "Communication": 30,
+    "pass_threshold": 85,
+    "reviewer": "Promotion Committee Member"
+  },
+  "M05": {
+    "Delivery": 40,
+    "Security": 25,
+    "Observability": 20,
+    "Operations": 15,
+    "pass_threshold": 85,
+    "reviewer": "PoC Manager"
+  }
+}

@@ -1,0 +1,429 @@
+[
+  {
+    "employee_id": "EMP-1001",
+    "case": "New-Hire Onboarding",
+    "plan": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "skills": [
+          "Python",
+          "REST APIs"
+        ],
+        "prerequisites": [],
+        "hours": 2,
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo."
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "skills": [
+          "Git",
+          "Linux"
+        ],
+        "prerequisites": [
+          "M01"
+        ],
+        "hours": 2,
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off."
+      },
+      {
+        "module_id": "M03",
+        "title": "Cloud, Kubernetes and Observability",
+        "skills": [
+          "Kubernetes",
+          "Observability",
+          "Azure Functions"
+        ],
+        "prerequisites": [
+          "M01",
+          "M02"
+        ],
+        "hours": 4,
+        "evaluation": "Deploy a monitored service and defend an incident runbook."
+      }
+    ],
+    "timeline_before": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-01",
+        "end": "2026-12-07",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        }
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off.",
+        "rubric": {
+          "Workflow correctness": 40,
+          "Documentation": 30,
+          "Team handoff": 30,
+          "pass_threshold": 80,
+          "reviewer": "Reporting Manager"
+        }
+      },
+      {
+        "module_id": "M03",
+        "title": "Cloud, Kubernetes and Observability",
+        "start": "2026-12-15",
+        "end": "2026-12-21",
+        "evaluation": "Deploy a monitored service and defend an incident runbook.",
+        "rubric": {
+          "Deployment": 35,
+          "Monitoring": 35,
+          "Runbook": 30,
+          "pass_threshold": 80,
+          "reviewer": "Platform SME"
+        }
+      }
+    ],
+    "timeline_after": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        },
+        "change_reason": "schedule disruption: bandwidth revised"
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "start": "2026-12-15",
+        "end": "2026-12-21",
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off.",
+        "rubric": {
+          "Workflow correctness": 40,
+          "Documentation": 30,
+          "Team handoff": 30,
+          "pass_threshold": 80,
+          "reviewer": "Reporting Manager"
+        },
+        "change_reason": "schedule disruption: bandwidth revised"
+      },
+      {
+        "module_id": "M03",
+        "title": "Cloud, Kubernetes and Observability",
+        "start": "2026-12-22",
+        "end": "2027-01-11",
+        "evaluation": "Deploy a monitored service and defend an incident runbook.",
+        "rubric": {
+          "Deployment": 35,
+          "Monitoring": 35,
+          "Runbook": 30,
+          "pass_threshold": 80,
+          "reviewer": "Platform SME"
+        },
+        "change_reason": "schedule disruption: bandwidth revised"
+      }
+    ],
+    "evaluation_rubrics": [
+      {
+        "Technical correctness": 40,
+        "Testing": 30,
+        "Security": 30,
+        "pass_threshold": 80,
+        "reviewer": "Engineering SME"
+      },
+      {
+        "Workflow correctness": 40,
+        "Documentation": 30,
+        "Team handoff": 30,
+        "pass_threshold": 80,
+        "reviewer": "Reporting Manager"
+      },
+      {
+        "Deployment": 35,
+        "Monitoring": 35,
+        "Runbook": 30,
+        "pass_threshold": 80,
+        "reviewer": "Platform SME"
+      }
+    ]
+  },
+  {
+    "employee_id": "EMP-2045",
+    "case": "Internal Promotion",
+    "plan": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "skills": [
+          "Python",
+          "REST APIs"
+        ],
+        "prerequisites": [],
+        "hours": 2,
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo."
+      },
+      {
+        "module_id": "M04",
+        "title": "Analytics Architecture and Executive Communication",
+        "skills": [
+          "Architecture",
+          "Executive communication",
+          "People leadership",
+          "Cloud analytics"
+        ],
+        "prerequisites": [
+          "M01"
+        ],
+        "hours": 4,
+        "evaluation": "Present an architecture recommendation and leadership 30-60-90 plan."
+      }
+    ],
+    "timeline_before": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-01",
+        "end": "2026-12-07",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        }
+      },
+      {
+        "module_id": "M04",
+        "title": "Analytics Architecture and Executive Communication",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Present an architecture recommendation and leadership 30-60-90 plan.",
+        "rubric": {
+          "Architecture": 35,
+          "Leadership": 35,
+          "Communication": 30,
+          "pass_threshold": 85,
+          "reviewer": "Promotion Committee Member"
+        }
+      }
+    ],
+    "timeline_after": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-01",
+        "end": "2026-12-07",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        }
+      },
+      {
+        "module_id": "M04",
+        "title": "Analytics Architecture and Executive Communication",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Present an architecture recommendation and leadership 30-60-90 plan.",
+        "rubric": {
+          "Architecture": 35,
+          "Leadership": 35,
+          "Communication": 30,
+          "pass_threshold": 85,
+          "reviewer": "Promotion Committee Member"
+        }
+      }
+    ],
+    "evaluation_rubrics": [
+      {
+        "Technical correctness": 40,
+        "Testing": 30,
+        "Security": 30,
+        "pass_threshold": 80,
+        "reviewer": "Engineering SME"
+      },
+      {
+        "Architecture": 35,
+        "Leadership": 35,
+        "Communication": 30,
+        "pass_threshold": 85,
+        "reviewer": "Promotion Committee Member"
+      }
+    ]
+  },
+  {
+    "employee_id": "EMP-3098",
+    "case": "Work-Stack / Assignment / PoC",
+    "plan": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "skills": [
+          "Python",
+          "REST APIs"
+        ],
+        "prerequisites": [],
+        "hours": 2,
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo."
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "skills": [
+          "Git",
+          "Linux"
+        ],
+        "prerequisites": [
+          "M01"
+        ],
+        "hours": 2,
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off."
+      },
+      {
+        "module_id": "M05",
+        "title": "Azure Event-Driven Integration",
+        "skills": [
+          "Azure Functions",
+          "Event Hub",
+          "Key Vault",
+          "Application Insights"
+        ],
+        "prerequisites": [
+          "M01",
+          "M02"
+        ],
+        "hours": 6,
+        "evaluation": "Deliver a secure PoC, operational runbook and deadline demo."
+      }
+    ],
+    "timeline_before": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-01",
+        "end": "2026-12-07",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        }
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off.",
+        "rubric": {
+          "Workflow correctness": 40,
+          "Documentation": 30,
+          "Team handoff": 30,
+          "pass_threshold": 80,
+          "reviewer": "Reporting Manager"
+        }
+      },
+      {
+        "module_id": "M05",
+        "title": "Azure Event-Driven Integration",
+        "start": "2026-12-15",
+        "end": "2026-12-21",
+        "evaluation": "Deliver a secure PoC, operational runbook and deadline demo.",
+        "rubric": {
+          "Delivery": 40,
+          "Security": 25,
+          "Observability": 20,
+          "Operations": 15,
+          "pass_threshold": 85,
+          "reviewer": "PoC Manager"
+        }
+      }
+    ],
+    "timeline_after": [
+      {
+        "module_id": "M01",
+        "title": "Python and API Foundations",
+        "start": "2026-12-01",
+        "end": "2026-12-07",
+        "evaluation": "Submit one tested REST API with authentication and a 10-minute demo.",
+        "rubric": {
+          "Technical correctness": 40,
+          "Testing": 30,
+          "Security": 30,
+          "pass_threshold": 80,
+          "reviewer": "Engineering SME"
+        }
+      },
+      {
+        "module_id": "M02",
+        "title": "Git, Linux and Team Delivery",
+        "start": "2026-12-08",
+        "end": "2026-12-14",
+        "evaluation": "Complete a branch/release exercise and obtain SME sign-off.",
+        "rubric": {
+          "Workflow correctness": 40,
+          "Documentation": 30,
+          "Team handoff": 30,
+          "pass_threshold": 80,
+          "reviewer": "Reporting Manager"
+        }
+      },
+      {
+        "module_id": "M05",
+        "title": "Azure Event-Driven Integration",
+        "start": "2026-12-15",
+        "end": "2026-12-21",
+        "evaluation": "Deliver a secure PoC, operational runbook and deadline demo.",
+        "rubric": {
+          "Delivery": 40,
+          "Security": 25,
+          "Observability": 20,
+          "Operations": 15,
+          "pass_threshold": 85,
+          "reviewer": "PoC Manager"
+        }
+      }
+    ],
+    "evaluation_rubrics": [
+      {
+        "Technical correctness": 40,
+        "Testing": 30,
+        "Security": 30,
+        "pass_threshold": 80,
+        "reviewer": "Engineering SME"
+      },
+      {
+        "Workflow correctness": 40,
+        "Documentation": 30,
+        "Team handoff": 30,
+        "pass_threshold": 80,
+        "reviewer": "Reporting Manager"
+      },
+      {
+        "Delivery": 40,
+        "Security": 25,
+        "Observability": 20,
+        "Operations": 15,
+        "pass_threshold": 85,
+        "reviewer": "PoC Manager"
+      }
+    ]
+  }
+]

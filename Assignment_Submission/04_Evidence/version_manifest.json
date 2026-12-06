@@ -1,0 +1,9 @@
+{
+  "manifest_version": "1.0",
+  "dataset_version": "ld-synthetic-2026-11-29",
+  "feature_set_version": "fs-v1.0",
+  "catalog_version": "catalog-v1.0",
+  "rubric_version": "rubric-v1.0",
+  "plan_generator_version": "plan-rules-v1.0",
+  "rollback": "Restore all referenced versions atomically; quarantine-blocked records never enter feature_store."
+}

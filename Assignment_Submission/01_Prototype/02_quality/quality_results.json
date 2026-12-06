@@ -1,0 +1,27 @@
+[
+  {
+    "employee_id": "EMP-1001",
+    "status": "PASS",
+    "failures": []
+  },
+  {
+    "employee_id": "EMP-2045",
+    "status": "PASS",
+    "failures": []
+  },
+  {
+    "employee_id": "EMP-3098",
+    "status": "PASS",
+    "failures": []
+  },
+  {
+    "employee_id": "EMP-BAD",
+    "status": "QUARANTINE",
+    "failures": [
+      "missing_jd_version_or_required_skills",
+      "pii_detected",
+      "contradictory_feedback",
+      "missing_schedule_feed"
+    ]
+  }
+]

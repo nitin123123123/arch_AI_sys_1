@@ -1,0 +1,6 @@
+employee_id,event_date,event_type,description,weekly_learning_hours,approved_leave_days,status
+EMP-1001,2026-11-29,calendar,Fortnightly production release,6.0,0.0,NORMAL
+EMP-1001,2026-12-08,leave_or_shift,Release crunch reducing study bandwidth to 1.5 h/week,1.5,0.0,DISRUPTION
+EMP-2045,2026-11-29,calendar,Quarter-end close and team planning,4.0,1.0,NORMAL
+EMP-3098,2026-11-29,poc_event,PoC deadline 2026-12-13,6.0,0.0,NORMAL
+EMP-BAD,,missing_feed,,,,QUARANTINE

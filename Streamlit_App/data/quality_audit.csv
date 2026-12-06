@@ -1,0 +1,5 @@
+employee_id,quality_status,failure_reasons,processed_at
+EMP-1001,PASS,,2026-11-29T19:40:01Z
+EMP-2045,PASS,,2026-11-29T19:40:01Z
+EMP-3098,PASS,,2026-11-29T19:40:02Z
+EMP-BAD,QUARANTINE,missing JD version and required skills; exposed PII; contradictory feedback; missing schedule feed,2026-11-29T19:40:02Z
